@@ -274,7 +274,7 @@ a {
 .why-choose-section {
   padding: 7rem 0;
   display :contents;
-
+  
  }
 
   .why-choose-section .img-wrap {
@@ -299,7 +299,9 @@ a {
       font-weight: 500;
       color: #2f2f2f; 
       font-family:'Times New Roman', Times, serif;
+      text-decoration: none;
     }
+    
 
 .feature {
   margin-bottom: 30px; }
