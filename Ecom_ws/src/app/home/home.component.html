@@ -50,41 +50,71 @@
 				</ul>
 			</nav>
 		<!--End un navbar Products-->
+		<!-- Start Deals Section -->
+			<section class="deals-section">
+				<h2>Nouvelle année, nouveau style, grandes offres</h2>
 
-		<!-- Start Category Section -->
-			<section class="category-section">
-				<div class="container">
-					<div class="section-header">
-						<h2>
-							<strong>Inspiration déco</strong>
-							<span>Explore styles to level up your lounge.</span>
-						</h2>
-					</div>
+				<div id="dealsCarousel" class="carousel slide" data-bs-ride="carousel">
+					<div class="carousel-inner">
 
-					<div class="category-grid">
-						<!-- Card 1 -->
-						<a class="category-card" href="#">
-							<img src="images/why-choose-us-img.jpg" alt="Sofas">
-							<div class="category-title">MODERNE →</div>
-						</a>
-
-						<!-- Card 2 -->
-						<a class="category-card" href="#">
-							<img src="images/why-choose-us-img.jpg" alt="Coffee Tables">
-							<div class="category-title">NOUVEAUTÉS →</div>
-						</a>
-
-						<!-- Card 3 -->
-						<a class="category-card" href="#">
-							<img src="images/why-choose-us-img.jpg" alt="TV Stands">
-							<div class="category-title">CLASSIC →</div>
-						</a>
+						<!-- Slide 1 avec 3 cartes -->
+						<div class="carousel-item active">
+							<div class="d-flex gap-3 justify-content-center">
+							<div class="deal-card text-center" style="flex: 0 0 300px;">
+								<span class="price-badge">STARTING AT $299</span>
+								<img src="images/rideau/1.jpg" class="mx-auto" alt="RIDEAU" style="max-width: 100%;">
+								<h3>RIDEAU</h3>
+							</div>
+							<div class="deal-card text-center" style="flex: 0 0 500px;">
+								<span class="price-badge">STARTING AT $349.99</span>
+								<img src="images/canapé/8.jpg" class="mx-auto" alt="Sofas" style="max-width: 100%;">
+								<h3>CANAPE</h3>
+							</div>
+							<div class="deal-card text-center" style="flex: 0 0 300px;">
+								<span class="price-badge">STARTING AT $899.99</span>
+								<img src="images/chaise/1.jpg" class="mx-auto" alt="Sectionals" style="max-width: 100%;">
+								<h3>CHAISE</h3>
+							</div>
+							</div>
 						</div>
 
+						<!-- Slide 2 avec 3 autres cartes -->
+						<div class="carousel-item">
+							<div class="d-flex gap-3 justify-content-center">
+								<div class="deal-card text-center" style="flex: 0 0 300px;">
+									<span class="price-badge">STARTING AT $399</span>
+									<img src="/images/lit/pouf_1.jpg" class="mx-auto" alt="Tables" style="max-width: 100%;">
+									<h3>POUF</h3>
+									
+								</div>
+								<div class="deal-card text-center" style="flex: 0 0 500px;">
+									<span class="price-badge">STARTING AT $459.99</span>
+									<img src="images/lit/1.jpg" class="mx-auto" alt="Chairs" style="max-width: 100%;">
+									<h3>LIT</h3>
+								</div>
+								<div class="deal-card text-center" style="flex: 0 0 300px;">
+									<span class="price-badge">STARTING AT $599.99</span>
+									<img src="/images/sèjour/1.jpg" class="mx-auto" alt="Lamps" style="max-width: 100%;">
+									<h3>Lamps</h3>
+									
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<!-- Contrôles -->
+					<button class="carousel-control-prev" type="button" data-bs-target="#dealsCarousel" data-bs-slide="prev">
+						<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Précédent</span>
+					</button>
+					<button class="carousel-control-next" type="button" data-bs-target="#dealsCarousel" data-bs-slide="next">
+						<span class="carousel-control-next-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Suivant</span>
+					</button>
 				</div>
 			</section>
-
-		<!-- End Category Section -->
+		<!-- End Deals Section -->
 
 		<!--Salon Section -->
 			<section class="svelte-bhxwtt" style="position: relative; width: auto; height: 600px; border: 1px solid #ccc;">
@@ -99,7 +129,7 @@
 			</section>
 		<!--End Salon Section -->
 
-		<!-- Start chaise Section -->
+		<!-- Start Category Section -->
 			<section class="category-section">
 				<div class="container">
 					<div class="section-header">
@@ -109,16 +139,53 @@
 						</h2>
 					</div>
 
+					<div class="category-grid">
+						<!-- Card 1 -->
+						<a class="category-card" href="#">
+							<img src="/images/salon/salon_moderne/4.jpg" alt="Sofas">
+							<div class="category-title">MODERNE →</div>
+						</a>
+
+						<!-- Card 2 -->
+						<a class="category-card" href="#">
+							<img src="/images/salon/1.jpg" alt="Coffee Tables">
+							<div class="category-title">NOUVEAUTÉS →</div>
+						</a>
+
+						<!-- Card 3 -->
+						<a class="category-card" href="#">
+							<img src="/images/salon/salon_marocain/7.jpg" alt="TV Stands">
+							<div class="category-title">CLASSIC →</div>
+						</a>
+						</div>
+
+				</div>
+			</section>
+
+		<!-- End Category Section -->
+
+		
+
+		<!-- Start chaise Section -->
+			<section class="category-section">
+				<div class="container">
+					<div class="section-header">
+						<h2>
+							<strong>Inspiration déco</strong>
+							<span>Styles de salon pour tous les espaces</span>
+						</h2>
+					</div>
+
 					<div class="category-grid-chaise">
 						<!-- Card 1 -->
 						<a class="category-card-chaise" href="#">
-							<img src="images/why-choose-us-img.jpg" alt="Sofas">
+							<img src="images/canapé/6.jpg" alt="Sofas">
 							<div class="category-title">MODERNE </div>
 						</a>
 
 						<!-- Card 2 -->
 						<a class="category-card-chaise" href="#">
-							<img src="images/why-choose-us-img.jpg" alt="Coffee Tables">
+							<img src="images/salon/classic/3.jpg" alt="Coffee Tables">
 						<div class="category-title">CLASSIC </div>
 						</a>
 					</div>
@@ -127,7 +194,6 @@
 			</section>
 
 		<!-- End Category Section -->
-
 
 		<!-- Start Why Choose Us Section -->
 		 
@@ -158,9 +224,9 @@
 		<!-- End Why Choose Us Section -->
 
 		<!--Sejour Section -->
-			<section class="svelte-bhxwtt" style="position: relative; width: auto; height: 600px; border: 1px solid #ccc; margin-top: 100px;">
+			<section class="svelte-bhxwtt" style="position: relative; width: auto; height: 600px; margin-top: 100px;">
 				<a href="#" class="overlay-link svelte-bhxwtt">
-					<img src="/images/sèjour/1.jpg" alt="Image" style="width: 100%; height: 100%; object-fit: cover; position: relative; top: 3px; right: 3px; bottom: 3px; left: 3px; z-index: 30;">
+					<img src="/images/Gif/classic_sejour_1.gif" alt="Image" style="width: 100%; height: 100%; object-fit: cover; position: relative; top: 3px; right: 3px; bottom: 3px; left: 3px; z-index: 30;">
 					<div style="position: absolute; top: 200px; left: 20px; color: white; z-index: 40; font-size: 30px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); ">
 					Chaque salon est une création d’art
 						<p><a href="" class="btn btn-secondary me-2" style="margin:30px">Shop Now</a></p>
@@ -176,20 +242,20 @@
 					<div class="section-header">
 						<h2>
 							<strong>Inspiration déco</strong>
-							<span>Explore styles to level up your lounge.</span>
+							<span>Styles de salon pour tous les espaces</span>
 						</h2>
 					</div>
 
 					<div class="category-grid-chaise">
 						<!-- Card 1 -->
 						<a class="category-card-chaise" href="#">
-							<img src="images/why-choose-us-img.jpg" alt="Sofas">
+							<img src="images/sèjour/4.jpg" alt="Sofas">
 							<div class="category-title">MODERNE </div>
 						</a>
 
 						<!-- Card 2 -->
 						<a class="category-card-chaise" href="#">
-							<img src="images/why-choose-us-img.jpg" alt="Coffee Tables">
+							<img src="images/sèjour/classic_sejour_2.jpg" alt="Coffee Tables">
 						<div class="category-title">CLASSIC </div>
 						</a>
 					</div>
@@ -206,188 +272,82 @@
 					<div class="row justify-content-between">
 						<div class="col-lg-7 mb-5 mb-lg-0">
 							<div class="imgs-grid">
-								<div class="grid grid-1"><img src="images/img-grid-1.jpg" alt="Untree.co"></div>
+								<div class="grid grid-1"><img src="images/chaise/2.jpg" alt="Untree.co"></div>
 								<div class="grid grid-2"><img src="images/img-grid-2.jpg" alt="Untree.co"></div>
-								<div class="grid grid-3"><img src="images/img-grid-3.jpg" alt="Untree.co"></div>
+								<div class="grid grid-3"><img src="images/rideau/rideau_vague/2.jpg" alt="Untree.co"></div>
 							</div>
 						</div>
-						<div class="col-lg-5 ps-lg-5">
-							<h2 class="section-title mb-4">We Help You Make Modern Interior Design</h2>
-							<p>Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant morbi tristique senectus et netus et malesuada</p>
-
-							<ul class="list-unstyled custom-list my-4">
-								<li>Donec vitae odio quis nisl dapibus malesuada</li>
-								<li>Donec vitae odio quis nisl dapibus malesuada</li>
-								<li>Donec vitae odio quis nisl dapibus malesuada</li>
-								<li>Donec vitae odio quis nisl dapibus malesuada</li>
-							</ul>
-							<p><a herf="#" class="btn">Explore</a></p>
+						<div class="col-lg-5 ps-lg-10">
+							<h2 class="section-title mb-7" style="position: absolute; letter-spacing: 2px; text-transform: uppercase; font-family: 'Times New Roman', Times, serif; font-size:40px;"><ul style="margin: 0px 0px 0px 150px;">Confort</ul> <ul style="margin: 170px ;">style</ul><ul style="margin: 200px"> Vie</ul> </h2>
 						</div>
 					</div>
 				</div>
 			</div>
 		<!-- End We Help Section -->
-		 <section class="deals-section">
-  <h2>New year, new look, big deals</h2>
+		
+		<!-- Start Deals Section -->
+			<section class="deals-section">
+				<h2>New year, new look, big deals</h2>
 
-  <div id="dealsCarousel" class="carousel slide" data-bs-ride="carousel">
-    <div class="carousel-inner">
+				<div id="dealsCarousel" class="carousel slide" data-bs-ride="carousel">
+					<div class="carousel-inner">
 
-      <!-- Slide 1 avec 3 cartes -->
-      <div class="carousel-item active">
-        <div class="d-flex gap-3 justify-content-center">
-          <div class="deal-card text-center" style="flex: 0 0 300px;">
-            <span class="price-badge">STARTING AT $299</span>
-            <img src="/images/sèjour/2.jpg" class="mx-auto" alt="Hot Buys" style="max-width: 100%;">
-            <h3>Hot Buys</h3>
-          </div>
-          <div class="deal-card text-center" style="flex: 0 0 500px;">
-            <span class="price-badge">STARTING AT $349.99</span>
-            <img src="/images/sèjour/3.jpg" class="mx-auto" alt="Sofas" style="max-width: 100%;">
-            <h3>Sofas</h3>
-          </div>
-          <div class="deal-card text-center" style="flex: 0 0 300px;">
-            <span class="price-badge">STARTING AT $899.99</span>
-            <img src="/images/sèjour/4.jpg" class="mx-auto" alt="Sectionals" style="max-width: 100%;">
-            <h3>Sectionals</h3>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 2 avec 3 autres cartes -->
-      <div class="carousel-item">
-        <div class="d-flex gap-3 justify-content-center">
-          <div class="deal-card text-center" style="flex: 0 0 300px;">
-            <span class="price-badge">STARTING AT $399</span>
-            <img src="/images/sèjour/2.jpg" class="mx-auto" alt="Chairs" style="max-width: 100%;">
-            <h3>Chairs</h3>
-          </div>
-          <div class="deal-card text-center" style="flex: 0 0 500px;">
-            <span class="price-badge">STARTING AT $459.99</span>
-            <img src="/images/sèjour/3.jpg" class="mx-auto" alt="Tables" style="max-width: 100%;">
-            <h3>Tables</h3>
-          </div>
-          <div class="deal-card text-center" style="flex: 0 0 300px;">
-            <span class="price-badge">STARTING AT $599.99</span>
-            <img src="/images/sèjour/4.jpg" class="mx-auto" alt="Lamps" style="max-width: 100%;">
-            <h3>Lamps</h3>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Contrôles -->
-    <button class="carousel-control-prev" type="button" data-bs-target="#dealsCarousel" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Précédent</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#dealsCarousel" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Suivant</span>
-    </button>
-  </div>
-</section>
-
-
-		<!-- Start Product Section -->
-			<div class="product-section">
-				<div class="container">
-					<div class="row">
-
-						<!-- Start Column 1 -->
-							<div class="col-md-12 col-lg-3 mb-5 mb-lg-0">
-								<h2 class="mb-4 section-title">Crafted with excellent material.</h2>
-								<p class="mb-4">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique. </p>
-								<p><a href="shop.html" class="btn">Explore</a></p>
-							</div> 
-						<!-- End Column 1 -->
-
-						<!-- Start Column 2 -->
-							<div class="col-12 col-md-4 col-lg-3 mb-5 mb-md-0">
-								<a class="product-item" href="cart.html">
-									<img src="images/product-1.png" class="img-fluid product-thumbnail">
-									<h3 class="product-title">Nordic Chair</h3>
-									<span class="icon-cross">
-										<img src="images/cross.svg" class="img-fluid">
-									</span>
-								</a>
-							</div> 
-						<!-- End Column 2 -->
-
-						<!-- Start Column 3 -->
-							<div class="col-12 col-md-4 col-lg-3 mb-5 mb-md-0">
-								<a class="product-item" href="cart.html">
-									<img src="images/product-2.png" class="img-fluid product-thumbnail">
-									<h3 class="product-title">Kruzo Aero Chair</h3>
-									<span class="icon-cross">
-										<img src="images/cross.svg" class="img-fluid">
-									</span>
-								</a>
+						<!-- Slide 1 avec 3 cartes -->
+						<div class="carousel-item active">
+							<div class="d-flex gap-3 justify-content-center">
+							<div class="deal-card text-center" style="flex: 0 0 300px;">
+								<span class="price-badge">STARTING AT $299</span>
+								<img src="/images/sèjour/2.jpg" class="mx-auto" alt="Hot Buys" style="max-width: 100%;">
+								<h3>Hot Buys</h3>
 							</div>
-						<!-- End Column 3 -->
-
-						<!-- Start Column 4 -->
-							<div class="col-12 col-md-4 col-lg-3 mb-5 mb-md-0">
-								<a class="product-item" href="cart.html">
-									<img src="images/product-3.png" class="img-fluid product-thumbnail">
-									<h3 class="product-title">Ergonomic Chair</h3>
-									<span class="icon-cross">
-										<img src="images/cross.svg" class="img-fluid">
-									</span>
-								</a>
+							<div class="deal-card text-center" style="flex: 0 0 500px;">
+								<span class="price-badge">STARTING AT $349.99</span>
+								<img src="/images/sèjour/3.jpg" class="mx-auto" alt="Sofas" style="max-width: 100%;">
+								<h3>Sofas</h3>
 							</div>
-						<!-- End Column 4 -->
+							<div class="deal-card text-center" style="flex: 0 0 300px;">
+								<span class="price-badge">STARTING AT $899.99</span>
+								<img src="/images/sèjour/4.jpg" class="mx-auto" alt="Sectionals" style="max-width: 100%;">
+								<h3>Sectionals</h3>
+							</div>
+							</div>
+						</div>
+
+						<!-- Slide 2 avec 3 autres cartes -->
+						<div class="carousel-item">
+							<div class="d-flex gap-3 justify-content-center">
+							<div class="deal-card text-center" style="flex: 0 0 300px;">
+								<span class="price-badge">STARTING AT $399</span>
+								<img src="/images/sèjour/2.jpg" class="mx-auto" alt="Chairs" style="max-width: 100%;">
+								<h3>Chairs</h3>
+							</div>
+							<div class="deal-card text-center" style="flex: 0 0 500px;">
+								<span class="price-badge">STARTING AT $459.99</span>
+								<img src="/images/sèjour/3.jpg" class="mx-auto" alt="Tables" style="max-width: 100%;">
+								<h3>Tables</h3>
+							</div>
+							<div class="deal-card text-center" style="flex: 0 0 300px;">
+								<span class="price-badge">STARTING AT $599.99</span>
+								<img src="/images/sèjour/4.jpg" class="mx-auto" alt="Lamps" style="max-width: 100%;">
+								<h3>Lamps</h3>
+							</div>
+							</div>
+						</div>
 
 					</div>
-				</div>
-			</div>
-		<!-- End Product Section -->
 
-		<!-- Start Popular Product -->
-			<div class="popular-product">
-				<div class="container">
-					<div class="row">
-						<div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
-							<div class="product-item-sm d-flex">
-								<div class="thumbnail">
-									<img src="images/product-1.png" alt="Image" class="img-fluid">
-								</div>
-								<div class="pt-3">
-									<h3>Nordic Chair</h3>
-									<p>Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio </p>
-									<p><a href="#">Read More</a></p>
-								</div>
-							</div>
-						</div>
-						<div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
-							<div class="product-item-sm d-flex">
-								<div class="thumbnail">
-									<img src="images/product-2.png" alt="Image" class="img-fluid">
-								</div>
-								<div class="pt-3">
-									<h3>Kruzo Aero Chair</h3>
-									<p>Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio </p>
-									<p><a href="#">Read More</a></p>
-								</div>
-							</div>
-						</div>
-						<div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
-							<div class="product-item-sm d-flex">
-								<div class="thumbnail">
-									<img src="images/product-3.png" alt="Image" class="img-fluid">
-								</div>
-								<div class="pt-3">
-									<h3>Ergonomic Chair</h3>
-									<p>Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio </p>
-									<p><a href="#">Read More</a></p>
-								</div>
-							</div>
-						</div>
-					</div>
+					<!-- Contrôles -->
+					<button class="carousel-control-prev" type="button" data-bs-target="#dealsCarousel" data-bs-slide="prev">
+						<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Précédent</span>
+					</button>
+					<button class="carousel-control-next" type="button" data-bs-target="#dealsCarousel" data-bs-slide="next">
+						<span class="carousel-control-next-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Suivant</span>
+					</button>
 				</div>
-			</div>
-		<!-- End Popular Product -->	
+			</section>
+		<!-- End Deals Section -->	
 
 		<!-- Start Testimonial Carousel -->
 			<div class="testimonial-section">

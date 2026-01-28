@@ -761,7 +761,7 @@ textarea {
 }
 .category-card-chaise img{
    width: 100%;
-  height: 100%;
+  height: 550px;
   display: block;
 }
 .category-grid-chaise {
@@ -777,7 +777,7 @@ textarea {
 
 .category-card img {
   width: 100%;
-  height: auto;
+  height: 400px;
   display: block;
 }
 
@@ -911,4 +911,56 @@ body {
 }
 .deals-section .carousel-item > div {
   gap: 20px; /* espace entre les cartes */
+}
+
+.product-title-bg {
+  background-color: rgb(136, 134, 134);
+  border: 1px solid white;  /* Fixed the missing 'solid' */
+  padding-top: 5px;          /* Fixed padding typo and gave some padding */
+  padding-bottom: 5px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin-bottom: 1px; /* To add some spacing below the heading */
+  color: white; /* Optional: better contrast */
+}
+
+.text-center {
+  text-align: center; /* centers the content */
+}
+
+.container {
+  max-width: 1200px; /* example width to keep content aligned */
+  margin: 0 ;    /* centers container horizontally */
+  padding: 0;   /* side padding */
+}
+
+.collection-title-bg {
+  padding: 40px 0;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.collection-title {
+  font-size: 40px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.collection-title a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.collection-title a:hover {
+  color: #86741b;
+  cursor: pointer;
 }
