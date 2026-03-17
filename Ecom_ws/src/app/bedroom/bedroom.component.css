@@ -18,3 +18,48 @@
   padding-top: 0 !important;
   margin-top: 0 !important;
 }
+
+.deal-card h3 {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #353333;
+  letter-spacing: 2px;
+  
+}
+.deal-card img {
+  transition: transform 0.4s ease;
+}
+
+.deal-card:hover img {
+  /*zoom d'images*/
+  transform: scale(1.05);
+}
+.deals-section_test .carousel-item > div {
+  gap: 20px; /* espace entre les cartes */
+}
+.nav-bar {
+  display: flex;
+  flex-direction: column;
+  color: #333;
+  font-weight: 100;
+  text-transform: uppercase;
+  font-family: 'Arial', sans-serif;
+  align-items: center;
+}
+
+.nav-img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover .nav-img {
+  transform: scale(1.05);
+}
+.nav-item {
+  background: #ffffff;
+  padding: 1px;
+  border-radius: 10px;
+}
