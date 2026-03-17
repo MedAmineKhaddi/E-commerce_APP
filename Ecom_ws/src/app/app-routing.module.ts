@@ -16,6 +16,7 @@ import { ChambreParentalComponent } from './chambre-parental/chambre-parental.co
 import { ChambreEnfantComponent } from './chambre-enfant/chambre-enfant.component';
 import { ChambreAmiComponent } from './chambre-ami/chambre-ami.component';
 import { ChambreAdolescentComponent } from './chambre-adolescent/chambre-adolescent.component';
+import { TerrasseComponent } from './terrasse/terrasse.component';
 
 const routes: Routes = [
   {path : 'home', component : HomeComponent},
@@ -35,6 +36,7 @@ const routes: Routes = [
   {path : 'ChambreEnfant' , component : ChambreEnfantComponent},
   {path : 'ChambreAdolescent' , component : ChambreAdolescentComponent},
   {path : 'ChambreAmis' , component : ChambreAmiComponent},
+  {path : 'terrasse' , component : TerrasseComponent}
 ];
 
 @NgModule({
